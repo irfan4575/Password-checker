@@ -1,2 +1,14 @@
-# Password-checker
- ---  ## 🔥 Why this project is good - Very easy to understand ✅   - Useful real-world concept ✅   - Good for interviews ✅   - Clean and simple GitHub project ✅    ---  If you want, next I can give you: - 🔥 1 more project (even cooler but still simple like **keylogger detector / hash generator / login system**)
+# Password Strength Checker
+
+## Description
+A simple Python tool to check password strength.
+
+## Features
+- Checks length
+- Detects uppercase letters
+- Detects numbers
+- Detects special characters
+
+## Usage
+```bash
+python password_checker.py
